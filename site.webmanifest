@@ -1,0 +1,23 @@
+{
+  "name": "MeshHop",
+  "short_name": "MeshHop",
+  "description": "The website of MeshHop, a messenger for MeshCore radios on iPhone, iPad and Mac.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "lang": "en",
+  "dir": "ltr",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": ["utilities", "social"],
+  "icons": [
+    { "src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Help", "url": "/help/" },
+    { "name": "Support", "url": "/support/" }
+  ]
+}

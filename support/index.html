@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeshHop Support: connect a MeshCore radio and fix problems</title>
+<meta name="description" content="Connect your MeshCore radio to an iPhone, iPad or Mac, solve pairing and sending problems, or ask a question.">
+<meta property="og:title" content="MeshHop Support: connect a MeshCore radio and fix problems">
+<meta property="og:description" content="Connect your MeshCore radio to an iPhone, iPad or Mac, solve pairing and sending problems, or ask a question.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://meshhop.app/img/share-support.png">
+<meta property="og:url" content="https://meshhop.app/support/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="MeshHop">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MeshHop Support: Connect your radio and fix problems.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://meshhop.app/support/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "MeshHop",
+   "item": "https://meshhop.app/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Support",
+   "item": "https://meshhop.app/support/"
+  }
+ ]
+}
+</script>
+<meta name="color-scheme" content="light dark">
+<meta name="application-name" content="MeshHop">
+<meta name="apple-mobile-web-app-title" content="MeshHop">
+<meta name="author" content="modusCell">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav aria-label="Main"><div><a href="../">MeshHop</a><a href="../#messages">Features</a><a href="../help/">Help</a><a href="../support/" aria-current="page">Support</a><a href="../privacy/">Privacy</a></div></nav>
+<main class="text">
+<h1>Support</h1>
+<p class="lead">Ask a question, report a problem or suggest something.</p>
+<div class="contact">
+  <p><a href="https://github.com/modusCell/meshhop-web/issues">Open GitHub Issues</a></p>
+  <p>You need a free GitHub account. Please say which device and radio you use, and what you saw. Everyone can read what you post, so leave out channel keys, channel links, passwords and other people’s messages.</p>
+  <p>For something private, open <b>Settings</b> in MeshHop and choose the address next to <b>Support</b>. This opens an email to us.</p>
+</div>
+
+<h2>Connect your radio</h2>
+<ol>
+  <li>Attach the antenna, then turn the radio on and keep it close. Transmitting without an antenna can damage a radio.</li>
+  <li>Open MeshHop and allow Bluetooth. Under <b>Radios nearby</b>, choose <b>Connect</b> next to your radio.</li>
+  <li>Enter the 6 digits shown on the radio’s screen.</li>
+  <li>In <b>Settings &gt; Radio</b>, choose the settings your local mesh uses. Check that they are legal where you are, then turn on <b>Allow transmitting</b>.</li>
+</ol>
+<p>The <a href="../help/">help page</a> explains every feature.</p>
+
+<h2>Common problems</h2>
+<details><summary>My radio is not listed</summary>
+  <p>A radio accepts one Bluetooth connection at a time. Disconnect it from your other devices and apps first. Then check that Bluetooth is on and that MeshHop may use it.</p></details>
+<details><summary>Pairing does not work</summary>
+  <p>Check the PIN on the radio’s screen. If it still fails, open the Bluetooth settings of your iPhone, iPad or Mac, choose <b>Forget This Device</b> for the radio, then connect again.</p></details>
+<details><summary>The connection keeps dropping</summary>
+  <p>Move closer to the radio. Walls, metal and distance weaken Bluetooth quickly. MeshHop reconnects by itself, and messages wait on the radio while it stays on.</p></details>
+<details><summary>I see no nodes or messages</summary>
+  <ul>
+    <li>Compare the frequency, bandwidth and spreading factor with those of your local mesh. They must be the same.</li>
+    <li>Try outdoors or higher up, and check the antenna.</li>
+    <li>In <b>Nodes</b>, choose <b>Find repeaters</b>. An answer shows that sending and receiving both work.</li>
+    <li>Wait. Nodes can be silent for hours, and there may be none in range.</li>
+  </ul></details>
+<details><summary>I cannot send</summary>
+  <p>If you see <b>Transmitting is off</b>, open <b>Settings &gt; Radio</b>, check the settings and turn on <b>Allow transmitting</b>. Changing a setting turns it off again.</p></details>
+<details><summary>My message says “No confirmation”</summary>
+  <p>The message or the reply may have been lost, or the other radio is off. The message may still have arrived. Try later, or select the person in <b>Nodes</b> and choose <b>Reset route</b>.</p></details>
+<details><summary>Messages are missing on my other device</summary>
+  <p>A radio deletes each message once it has handed it over. If you use an iPhone and a Mac with the same radio, each one keeps only the messages it collected.</p></details>
+<details><summary>I get no notifications</summary>
+  <p>Turn them on in <b>Settings &gt; Notifications</b>. MeshHop must be running and connected to your radio to notify you.</p></details>
+
+<h2>Block or report someone</h2>
+<p>Open the menu of a message: touch and hold it on the iPhone or iPad, or Control-click it on the Mac.</p>
+<ul>
+  <li><b>Block sender</b> hides that person on your device. To undo it, open <b>Settings &gt; Blocked senders</b>.</li>
+  <li><b>Report message</b> opens an email to us with the message and its sender. Nothing is sent until you send it.</li>
+</ul>
+<p>We can advise you and improve the filter. We cannot remove messages or people from the mesh, because messages go from radio to radio and not through us.</p>
+</main>
+<footer><div class="w"><nav aria-label="Footer"><a href="../">MeshHop</a><a href="../help/">Help</a><a href="../support/" aria-current="page">Support</a><a href="../privacy/">Privacy</a><a href="https://github.com/modusCell/meshhop-web/issues">GitHub Issues</a></nav><p>MeshHop is an independent app. It is not made or endorsed by the MeshCore project. Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc.</p></div></footer>
+</body>
+</html>

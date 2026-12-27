@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MeshHop Help: every feature explained</title>
+<meta name="description" content="How to use MeshHop with a MeshCore radio: messages, channels, nodes, routes, live packets, radio settings, privacy and safety.">
+<meta property="og:title" content="MeshHop Help: every feature explained">
+<meta property="og:description" content="How to use MeshHop with a MeshCore radio: messages, channels, nodes, routes, live packets, radio settings, privacy and safety.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://meshhop.app/img/share-help.png">
+<meta property="og:url" content="https://meshhop.app/help/">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="MeshHop">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MeshHop Help: Every feature, explained.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://meshhop.app/help/">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "MeshHop",
+   "item": "https://meshhop.app/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Help",
+   "item": "https://meshhop.app/help/"
+  }
+ ]
+}
+</script>
+<meta name="color-scheme" content="light dark">
+<meta name="application-name" content="MeshHop">
+<meta name="apple-mobile-web-app-title" content="MeshHop">
+<meta name="author" content="modusCell">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav aria-label="Main"><div><a href="../">MeshHop</a><a href="../#messages">Features</a><a href="../help/" aria-current="page">Help</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></div></nav>
+<main class="help w">
+<header class="c"><h1>Help</h1><p class="lead">Every feature of MeshHop, explained.</p></header>
+<div class="guide">
+<nav class="toc" aria-label="On this page"><ul><li><a href="#start">Get started</a></li><li><a href="#messages">Messages</a></li><li><a href="#channels">Channels</a></li><li><a href="#nodes">Nodes</a></li><li><a href="#live">Live</a></li><li><a href="#radio">Radio settings</a></li><li><a href="#sharing">What you share and store</a></li><li><a href="#safety">Notifications and safety</a></li><li><a href="#app">The app itself</a></li><li><a href="#words">Words you will meet</a></li></ul></nav>
+<div>
+<section id="start"><h2>Get started</h2><p class="intro">Your radio talks to the mesh. Your iPhone, iPad or Mac is its screen and keyboard, linked over Bluetooth.</p>
+<div class="entry" id="start-connect-your-radio"><h3>Connect your radio</h3><div><ol><li>Attach the antenna, then turn the radio on and keep it close. Transmitting without an antenna can damage a radio.</li><li>Under <b>Radios nearby</b>, choose <b>Connect</b> next to your radio.</li><li>Enter the 6 digits shown on the radio’s screen.</li></ol><p>From then on, MeshHop reconnects by itself. A radio accepts one Bluetooth connection at a time.</p></div></div>
+<div class="entry" id="start-choose-the-radio-settings"><h3>Choose the radio settings</h3><div><p>Radios hear each other only if their frequency, bandwidth and spreading factor are the same. Ask the people in your local mesh what they use.</p><ol><li>Open <b>Settings &gt; Radio</b>.</li><li>Choose a <b>Preset</b>, or enter the settings yourself. There are presets for the EU and UK, Australia, New Zealand and Portugal.</li><li>Check that the frequency and power are legal where you are. Presets come from the MeshCore community and are not legal advice.</li></ol></div></div>
+<div class="entry" id="start-allow-transmitting"><h3>Allow transmitting</h3><div><p>MeshHop sends nothing until you turn on <b>Allow transmitting</b> in <b>Settings &gt; Radio</b>. This also saves the settings to the radio. You can listen before that. If you change a setting, transmitting is off again until you allow it.</p><p>The radio itself can still reply to others.</p></div></div>
+<div class="entry" id="start-announce-yourself"><h3>Announce yourself</h3><div><p>In <b>Settings &gt; Radio</b>, choose <b>Announce to others</b> to send your radio’s name and public key. You can reach radios in direct range, or the whole mesh through repeaters. Others can then find you and write to you. Announcements are not encrypted.</p></div></div>
+<div class="entry" id="start-try-it-without-a-radio"><h3>Try it without a radio</h3><div><p>Choose <b>Use a simulated radio</b> on the first screen. Its nodes and messages are made up, and nothing is transmitted or kept.</p></div></div>
+</section>
+<section id="messages"><h2>Messages</h2><p class="intro">Write to a channel or to one person. To open the menu of a message, touch and hold it on an iPhone or iPad, or Control-click it on a Mac.</p><picture><source srcset="../img/mac-messages-dark.webp" media="(prefers-color-scheme: dark)"><img src="../img/mac-messages-light.webp" width="2000" height="1250" alt="Messages on the Mac, with the channel list, a conversation and its notes." loading="lazy"></picture>
+<div class="entry" id="messages-write-to-one-person"><h3>Write to one person</h3><div><p>In <b>Nodes</b>, select the person and choose <b>Send a message</b>. Only the two of you can read it. After that, the conversation is listed in <b>Messages</b>.</p></div></div>
+<div class="entry" id="messages-what-the-status-means"><h3>What the status means</h3><div><ul><li><b>waiting</b>: channel messages go out one at a time. The next one waits until a repeat is heard, at most about 10 seconds.</li><li><b>sent</b>: your radio accepted the message. Channel messages stay at this status, because channels have no delivery receipts.</li><li><b>Delivered</b>: the other person’s radio confirmed it. The time is the full round trip.</li><li><b>No confirmation</b>: the wait ran out. The message may still have arrived.</li></ul></div></div>
+<div class="entry" id="messages-automatic-retries"><h3>Automatic retries</h3><div><p>If a direct message is not confirmed, MeshHop sends it again. It makes up to three attempts. Choose from one to four in <b>Settings</b>, under <b>Attempts for direct messages</b>. The last attempt goes through every repeater in reach. Choose <b>Stop retrying</b> under a message to end it early.</p></div></div>
+<div class="entry" id="messages-repeats"><h3>Repeats</h3><div><p>Under your channel messages you see how often your radio heard a repeater pass them on. Choose the number to see which repeaters. A repeat does not show that anyone read the message, and hearing none does not mean it was lost.</p></div></div>
+<div class="entry" id="messages-send-again"><h3>Send again</h3><div><p>This appears under a channel message if no repeat was heard within 30 seconds. Radios that already have the message ignore the second one.</p></div></div>
+<div class="entry" id="messages-reply-and-mention"><h3>Reply and mention</h3><div><p>In a channel or room, choose <b>Reply</b> in the menu of a message. This puts the sender’s name in front of your text. You can also type @ and choose the name of someone who wrote before. Messages that mention your radio’s name have a tinted background.</p></div></div>
+<div class="entry" id="messages-signal-report"><h3>Signal report</h3><div><p><b>Signal report</b> in the menu of a message writes how well you heard it: the signal, the number of hops and, if known, the first repeaters on the way. You can change the text before you send it. To end it with your city or town, enter it in <b>Settings</b> under <b>Signal report</b>.</p></div></div>
+<div class="entry" id="messages-drawings"><h3>Drawings</h3><div><p>In a channel, choose <b>Draw a picture</b> next to the text field. There is a pen, an eraser, undo and clear. Drawings are black and white with 32 by 32 pixels, so they fit in one packet. Only MeshHop shows them, and they cannot be sent as direct messages.</p></div></div>
+<div class="entry" id="messages-links-in-messages"><h3>Links in messages</h3><div><p>Web and email addresses, channel names such as #hiking, and MeshCore links work in messages. MeshHop asks before it adds a channel or a person to your radio.</p></div></div>
+<div class="entry" id="messages-search"><h3>Search</h3><div><p><b>Search messages</b> looks through the text and the names of senders in all conversations. Select a result to see it in its place.</p></div></div>
+<div class="entry" id="messages-unread-messages-and-drafts"><h3>Unread messages and drafts</h3><div><p>A conversation opens at the first unread message, below <b>New messages</b>. A text you have not sent yet is kept until you come back.</p></div></div>
+<div class="entry" id="messages-message-length"><h3>Message length</h3><div><p>Messages are short. When you get close to the limit, a number shows how many bytes are left. Accents and emoji take more than one byte.</p></div></div>
+<div class="entry" id="messages-notes-about-a-conversation"><h3>Notes about a conversation</h3><div><p>The info button shows who can read a conversation, what each status means and who wrote in it. In a channel, you also find its link, QR code and notifications there.</p></div></div>
+<div class="entry" id="messages-copy-and-delete"><h3>Copy and delete</h3><div><p><b>Copy</b> and <b>Delete</b> are in the menu of a message. To delete a whole conversation, choose <b>Delete messages</b> in its notes. This deletes only from your device. Others keep their copies.</p></div></div>
+</section>
+<section id="channels"><h2>Channels</h2><p class="intro">A channel is a group conversation for everyone who has the same key. Names in it are not checked, so they are not proof of who wrote.</p>
+<div class="entry" id="channels-add-a-channel"><h3>Add a channel</h3><div><p>In <b>Messages</b>, choose <b>Add channel</b>, then the kind:</p><ul><li><b>Hashtag</b>: the key comes from the name, so anyone who types the same name joins. Capitals count.</li><li><b>Private</b>: MeshHop makes a new random key. Only people you invite can read it.</li><li><b>From a link</b>: paste a channel link from someone else.</li><li><b>Public</b>: the channel every MeshCore radio starts with. Its key is published, so anyone can read it.</li></ul></div></div>
+<div class="entry" id="channels-find-channels-in-use-nearby"><h3>Find channels in use nearby</h3><div><p><b>Heard nearby</b> in <b>Messages</b> tries likely names on the packets your radio has heard since the app started. You can also type a name to try. Channels it recognises can be added. Private channels stay under <b>Not recognised</b>. This transmits nothing.</p></div></div>
+<div class="entry" id="channels-invite-others"><h3>Invite others</h3><div><p>In the channel’s notes, choose <b>Copy link</b> or <b>Show QR code</b>. Whoever has the link of a private channel can read and write in it, and you cannot take it back. Send it only over something you trust.</p></div></div>
+<div class="entry" id="channels-rename-a-channel"><h3>Rename a channel</h3><div><p>Choose <b>Rename</b> in its notes. Only you see the new name. Hashtag channels cannot be renamed, because their key comes from the name.</p></div></div>
+<div class="entry" id="channels-leave-a-channel"><h3>Leave a channel</h3><div><p>Choose <b>Remove channel</b> in its notes. The radio forgets the key. Stored messages stay on your device and return if you join again.</p></div></div>
+</section>
+<section id="nodes"><h2>Nodes</h2><p class="intro">The people, repeaters, rooms and sensors your radio has heard. A node appears when it announces itself, which can take hours.</p><picture><source srcset="../img/mac-nodes-dark.webp" media="(prefers-color-scheme: dark)"><img src="../img/mac-nodes-light.webp" width="2000" height="1250" alt="Nodes on the Mac, with a table and the details of a repeater." loading="lazy"></picture>
+<div class="entry" id="nodes-kinds-of-node"><h3>Kinds of node</h3><div><ul><li><b>Companion</b>: a person with a radio, like you.</li><li><b>Repeater</b>: passes messages on. It cannot read encrypted ones.</li><li><b>Room server</b>: keeps messages for its members.</li><li><b>Sensor</b>: reports measurements.</li></ul></div></div>
+<div class="entry" id="nodes-search-filter-and-sort"><h3>Search, filter and sort</h3><div><p>Search for a name or the start of a key. <b>Filter and sort</b> shows one kind, such as <b>Favourites</b> or <b>Repeaters</b>, and sets the order: by name, last heard or hops. On the Mac, you can also click the heading of a column.</p></div></div>
+<div class="entry" id="nodes-favourites-and-names"><h3>Favourites and names</h3><div><p>Open a node and choose <b>Add to favourites</b> or <b>Rename</b>. A new name is only on your radio, and is replaced when the node next announces itself.</p></div></div>
+<div class="entry" id="nodes-find-repeaters"><h3>Find repeaters</h3><div><p><b>Find repeaters</b> asks the repeaters in direct range to answer. You see how well each one hears you, and how well you hear it. Transmitting must be allowed.</p></div></div>
+<div class="entry" id="nodes-the-route-of-your-messages"><h3>The route of your messages</h3><div><p>The details of a node show the repeaters your messages pass. If no route is known, the first message goes to every repeater in reach, and your radio learns the route from the reply. If messages stop arriving, choose <b>Reset route</b>. <b>Copy route</b> copies the codes of the repeaters.</p></div></div>
+<div class="entry" id="nodes-trace-a-route"><h3>Trace a route</h3><div><p><b>Trace route</b> sends a small test packet to a repeater and back, and shows the signal at each step. This tells you where a route is weak. For a person, it tests the repeaters on the way to them. It is offered once that way is known.</p></div></div>
+<div class="entry" id="nodes-ask-for-information"><h3>Ask for information</h3><div><p><b>Ask for information</b> gets a node’s battery and sensor readings. Repeaters also tell their status and which repeaters they hear. A person’s radio answers only if they allow it.</p></div></div>
+<div class="entry" id="nodes-rooms-and-logging-in"><h3>Rooms and logging in</h3><div><p>Choose <b>Open the room</b>, then <b>Log in</b> to get its posts, including those you missed. Repeaters and sensors can also ask for a login. The owner gives you the password, and MeshHop does not keep it. A room’s owner can read everything in it.</p></div></div>
+<div class="entry" id="nodes-location"><h3>Location</h3><div><p>If a node announces its location, you can copy the coordinates or open them in Google Maps, which sends them to Google. The owner sets the location, so it can be rough or out of date.</p></div></div>
+<div class="entry" id="nodes-share-a-node"><h3>Share a node</h3><div><p>Under <b>Share this node</b>, copy a link, show a QR code, export a file or send the node’s own announcement to radios nearby.</p></div></div>
+<div class="entry" id="nodes-add-a-node-yourself"><h3>Add a node yourself</h3><div><p>Choose the add button, then <b>From a link</b>, <b>From a public key</b> or <b>From a file</b>. Files need transmitting to be allowed. Nodes under <b>Heard, not stored</b> can be added with <b>Add to my radio</b>.</p></div></div>
+<div class="entry" id="nodes-remove-nodes"><h3>Remove nodes</h3><div><p>Choose <b>Remove from my radio</b> in the details. For several at once, tap <b>Select</b> on an iPhone or iPad, or hold down Command or Shift while you click on a Mac.</p></div></div>
+</section>
+<section id="live"><h2>Live</h2><p class="intro">Every packet your radio reports, whoever it is for.</p><picture><source srcset="../img/mac-live-dark.webp" media="(prefers-color-scheme: dark)"><img src="../img/mac-live-light.webp" width="2000" height="1250" alt="Live on the Mac, with a list of packets and the details of one." loading="lazy"></picture>
+<div class="entry" id="live-look-inside-a-packet"><h3>Look inside a packet</h3><div><p>Select a packet to see what it is, which way it came, its signal and whether it is encrypted. For an announcement, MeshHop also checks the signature. Choose a field below the bytes to see where it is in the packet.</p></div></div>
+<div class="entry" id="live-several-copies"><h3>Several copies</h3><div><p>A packet often arrives more than once, through different repeaters. <b>Heard … times</b> lists each copy with its own path and signal.</p></div></div>
+<div class="entry" id="live-hops-signal-and-route"><h3>Hops, signal and route</h3><div><ul><li><b>Hops</b>: how many repeaters passed the packet on. 0 means you heard the sender directly.</li><li><b>Signal</b>: how far the packet stood out from the noise, measured on the last hop only. LoRa can read packets below 0 dB.</li><li><b>Route</b>: whether the packet went to everyone in range, or along a set route.</li></ul></div></div>
+<div class="entry" id="live-filter"><h3>Filter</h3><div><p>Show only channel messages, direct messages, announcements, delivery confirmations or other packets. <b>Heard directly</b> leaves only packets that came without a repeater. MeshHop still records everything.</p></div></div>
+<div class="entry" id="live-pause-export-and-clear"><h3>Pause, export and clear</h3><div><p><b>Pause</b> holds the list still while MeshHop keeps recording. <b>Export</b> saves all packets to a JSON file. <b>Clear</b> removes them.</p></div></div>
+<div class="entry" id="live-what-is-missing"><h3>What is missing</h3><div><p>Live is not a complete record. The radio skips packets over 173 bytes and does not report its own transmissions.</p></div></div>
+</section>
+<section id="radio"><h2>Radio settings</h2><p class="intro">In <b>Settings &gt; Radio</b>. The radio keeps them, so they also apply without MeshHop.</p>
+<div class="entry" id="radio-frequency-bandwidth-and-more"><h3>Frequency, bandwidth and more</h3><div><ul><li><b>Frequency</b>: all radios in a mesh share it. Rules differ by country.</li><li><b>Bandwidth</b>: narrow reaches further but sends more slowly.</li><li><b>Spreading factor</b>: higher reaches further, but takes longer to send.</li><li><b>Coding rate</b>: higher corrects more errors, but is slower.</li><li><b>Power</b>: your local limit may be lower than the radio’s maximum.</li></ul></div></div>
+<div class="entry" id="radio-path-hash-size"><h3>Path hash size</h3><div><p>How many bytes name each repeater a message passes. More avoid mix-ups but make messages longer. Choose what your mesh uses.</p></div></div>
+<div class="entry" id="radio-listen-before-sending"><h3>Listen before sending</h3><div><p>The radio checks for any signal before it sends, not only for a message it is already receiving. It waits up to 4 seconds, then sends anyway. This is shown if your radio’s firmware supports it.</p></div></div>
+<div class="entry" id="radio-extra-confirmations"><h3>Extra confirmations</h3><div><p>Confirms each direct message you receive more than once, in case one is lost.</p></div></div>
+<div class="entry" id="radio-name-battery-and-firmware"><h3>Name, battery and firmware</h3><div><p>Under <b>This radio</b> you see its name, battery, storage, model, firmware and clock. <b>Rename</b> changes the name others see. MeshHop sets the clock when it connects.</p></div></div>
+<div class="entry" id="radio-what-the-radio-counts"><h3>What the radio counts</h3><div><p>Packets received and sent, damaged packets, time on the air, noise and problems, all since the radio was turned on. Not every firmware reports all of them.</p></div></div>
+<div class="entry" id="radio-your-qr-code"><h3>Your QR code</h3><div><p>Choose <b>Show QR code</b> and let others scan it to add you.</p></div></div>
+<div class="entry" id="radio-disconnect-restart-or-change-radio"><h3>Disconnect, restart or change radio</h3><div><p>These are at the end of the page. If you choose <b>Use another radio</b>, stored messages stay on your device and return when you connect the old radio again.</p></div></div>
+</section>
+<section id="sharing"><h2>What you share and store</h2><p class="intro">The radio keeps these settings too, and follows them without MeshHop.</p>
+<div class="entry" id="sharing-your-location"><h3>Your location</h3><div><p>In <b>Settings &gt; Shared information</b>, you can enter a location for your radio and decide whether announcements include it. Anyone in reach can read it, and some people publish it on maps. MeshHop never asks for your device’s location.</p></div></div>
+<div class="entry" id="sharing-who-may-ask-your-radio"><h3>Who may ask your radio</h3><div><p>Under <b>Answer when asked</b>, choose who gets your battery level, location and sensor readings: nobody, chosen people or all contacts. You choose people in their details under <b>Nodes</b>. If the battery is set to <b>Nobody</b>, your radio answers nothing.</p></div></div>
+<div class="entry" id="sharing-automatic-adding"><h3>Automatic adding</h3><div><p>In <b>Settings &gt; Automatic adding</b>, choose which kinds of node your radio stores by itself, and from how far away. <b>Replace the oldest</b> makes room when the list is full, but never removes a favourite.</p></div></div>
+</section>
+<section id="safety"><h2>Notifications and safety</h2><p class="intro">On a mesh, nobody can remove a message for everyone. You decide what your own device shows.</p>
+<div class="entry" id="safety-notifications"><h3>Notifications</h3><div><p>Turn them on in <b>Settings &gt; Notifications</b>. For each channel, choose all messages, only those that mention you, or none. Direct messages are always notified. MeshHop must be running, also in the background, and connected to your radio.</p></div></div>
+<div class="entry" id="safety-block-a-sender"><h3>Block a sender</h3><div><p>Choose <b>Block sender</b> in the menu of a message. In channels and rooms this goes by name, so it also hides others who use that name. In a direct message it goes by the person’s key, so a new name does not help them. To undo it, open <b>Settings &gt; Blocked senders</b>.</p></div></div>
+<div class="entry" id="safety-report-a-message"><h3>Report a message</h3><div><p><b>Report message</b> opens an email to us with the message and its sender. Nothing is sent until you send it. We cannot remove messages from other people’s radios.</p></div></div>
+<div class="entry" id="safety-hide-offensive-messages"><h3>Hide offensive messages</h3><div><p>Messages with strong insults or slurs are covered. So is every drawing from someone else, because MeshHop cannot judge a picture. Choose <b>Show</b> to see one. Add your own words or turn this off in <b>Settings &gt; Hide offensive messages</b>.</p></div></div>
+</section>
+<section id="app"><h2>The app itself</h2>
+<div class="entry" id="app-appearance"><h3>Appearance</h3><div><p>In <b>Settings</b>, choose light, dark or the same as the system.</p></div></div>
+<div class="entry" id="app-text-size"><h3>Text size</h3><div><p>On the Mac, use <b>View &gt; Make text bigger</b> or the slider in <b>Settings</b>. This changes the messages in a conversation. On an iPhone or iPad, MeshHop follows the text size of the system.</p></div></div>
+<div class="entry" id="app-languages"><h3>Languages</h3><div><p>English, German, French, Dutch, Polish, Italian and Danish. MeshHop follows your device. You can choose another language for it in the settings of iOS, iPadOS or macOS.</p></div></div>
+<div class="entry" id="app-explanations-in-the-app"><h3>Explanations in the app</h3><div><p><b>What do these words mean?</b> explains the terms on many screens. On the Mac, there is also a guide under <b>Help &gt; MeshHop Help</b>.</p></div></div>
+<div class="entry" id="app-contact-us"><h3>Contact us</h3><div><p>For questions and problems, use <a href="https://github.com/modusCell/meshhop-web/issues">GitHub Issues</a>. For something private, choose the address next to <b>Support</b> in <b>Settings</b>.</p></div></div>
+<div class="entry" id="app-more-than-one-device"><h3>More than one device</h3><div><p>A radio deletes each message once it has handed it over. If you use an iPhone and a Mac with the same radio, each keeps only the messages it collected.</p></div></div>
+<div class="entry" id="app-keyboard-shortcuts-on-the-mac"><h3>Keyboard shortcuts on the Mac</h3><div><table><tbody><tr><th scope="row">⌘F</th><td>Search messages</td></tr><tr><th scope="row">⌘,</th><td>Settings</td></tr><tr><th scope="row">⌘[</th><td>Back, in Settings</td></tr><tr><th scope="row">⌘+ and ⌘−</th><td>Bigger or smaller text</td></tr><tr><th scope="row">⌘0</th><td>Normal text size</td></tr><tr><th scope="row">⌘Z</th><td>Undo, in a drawing</td></tr><tr><th scope="row">⌫</th><td>Remove the selected nodes</td></tr></tbody></table></div></div>
+</section>
+<section id="words"><h2>Words you will meet</h2>
+<div class="entry" id="words-announcement"><h3>Announcement</h3><div><p>A node sending its name, type and public key, signed so that others can check it. MeshCore calls it an advert.</p></div></div>
+<div class="entry" id="words-contact"><h3>Contact</h3><div><p>A node your radio has stored. You need a contact to send a direct message.</p></div></div>
+<div class="entry" id="words-flood"><h3>Flood</h3><div><p>Sending a packet to everyone in range, with every repeater passing it on. It needs no known route, but uses the most air time.</p></div></div>
+<div class="entry" id="words-hop"><h3>Hop</h3><div><p>One repeater on the way. A packet heard directly has made 0 hops.</p></div></div>
+<div class="entry" id="words-route"><h3>Route</h3><div><p>The repeaters a packet visits, in order. Once your radio knows one, it uses that instead of a flood.</p></div></div>
+<div class="entry" id="words-snr-and-rssi"><h3>SNR and RSSI</h3><div><p>RSSI is how strong a packet arrived. SNR is how far it stood out from the noise.</p></div></div>
+</section>
+<p class="more">Something does not work? See <a href="../support/">Support</a>, or ask on <a href="https://github.com/modusCell/meshhop-web/issues">GitHub Issues</a>.</p>
+</div>
+</div>
+</main>
+<footer><div class="w"><nav aria-label="Footer"><a href="../">MeshHop</a><a href="../help/" aria-current="page">Help</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="https://github.com/modusCell/meshhop-web/issues">GitHub Issues</a></nav><p>MeshHop is an independent app. It is not made or endorsed by the MeshCore project. Apple, iPhone, iPad, Mac and App Store are trademarks of Apple Inc.</p></div></footer>
+</body>
+</html>
