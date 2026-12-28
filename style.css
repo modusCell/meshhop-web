@@ -56,6 +56,7 @@ h3 {
 }
 a {
   color: var(--blue);
+  text-decoration: none;
 }
 a:focus-visible,input:focus-visible+span {
   outline: 3px solid var(--blue);
@@ -109,7 +110,6 @@ nav div {
 }
 nav a {
   color: var(--ink);
-  text-decoration: none;
   padding: 12px 10px;
 }
 nav a:first-child {
@@ -561,10 +561,6 @@ nav a:hover {
   margin-top: 18px;
   padding: 8px;
   font-size: 19px;
-  text-decoration: none;
-}
-.privacy a:hover {
-  text-decoration: underline;
 }
 dl {
   margin: clamp(32px,4vw,52px) auto 0;
@@ -612,7 +608,7 @@ footer nav a,footer nav a:first-child {
   padding: 8px 0;
 }
 footer nav a:hover {
-  text-decoration: underline;
+  color: var(--blue);
 }
 @supports (animation-timeline:view()) {
   @media (prefers-reduced-motion:no-preference) {
@@ -763,11 +759,7 @@ footer nav a:hover {
 .contact p:first-child a {
   font-size: clamp(22px,3vw,28px);
   font-weight: 600;
-  text-decoration: none;
   overflow-wrap: anywhere;
-}
-.contact p:first-child a:hover {
-  text-decoration: underline;
 }
 details {
   border-bottom: 1px solid var(--edge);
