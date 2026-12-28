@@ -189,7 +189,21 @@ nav a:hover {
 }
 .soon {
   color: var(--dim);
+  text-wrap: balance;
   margin-top: 14px;
+}
+.get {
+  margin-top: 22px;
+}
+.button {
+  display: inline-block;
+  padding: 9px 20px;
+  border-radius: 99px;
+  background: var(--blue);
+  color: var(--bg);
+}
+.button:hover {
+  opacity: .88;
 }
 .trio {
   position: relative;
@@ -720,6 +734,32 @@ footer nav a:hover {
   text-align: center;
   margin-top: 16px;
 }
+.text>.icon {
+  width: 110px;
+  margin: 0 auto 12px;
+}
+.text>:is(.get,.soon) {
+  text-align: center;
+}
+.text>.get {
+  margin-top: 26px;
+}
+.text>.soon {
+  font-size: 15px;
+}
+pre {
+  margin: 14px 0 0;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--card);
+  font: 14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+  letter-spacing: 0;
+  overflow-x: auto;
+}
+.sum {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
 .date {
   text-align: center;
   color: var(--dim);
@@ -933,7 +973,7 @@ nav.toc {
   }
 }
 @media (max-width: 480px) {
-  body > nav a[href$="#messages"] {
+  body > nav a:is([href$="#messages"],[href$="privacy/"]) {
     display: none;
   }
 }
