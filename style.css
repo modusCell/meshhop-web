@@ -221,6 +221,11 @@ nav a:hover {
   max-width: 15em;
   margin: auto;
 }
+.credit {
+  color: var(--dim);
+  margin-top: 20px;
+  text-wrap: balance;
+}
 .way svg {
   margin: clamp(40px,6vw,72px) auto 0;
 }
