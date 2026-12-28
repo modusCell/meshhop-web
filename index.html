@@ -71,34 +71,46 @@
   <div class="notes c w"><p class="note on-mac">On the Mac, the list, the conversation and its details sit side by side.</p><p class="note on-pad">On the iPad, the list stays next to the conversation.</p><p class="note on-phone">On the iPhone, the conversation gets the whole screen.</p></div>
   <div class="points w rise"><div><h3>Channels</h3><p>Join the public channel, open a hashtag channel, or make a private one and invite people with a link or QR code.</p></div><div><h3>Direct messages</h3><p>Only you and the other person can read them. If their radio does not confirm one, MeshHop sends it again, up to three times.</p></div><div><h3>How it arrived</h3><p>See how many hops a message took and how strong the signal was. Under your own, see which repeaters passed it on.</p></div></div>
 </section>
-<section class="feature" id="nodes">
+<section class="feature" id="drawings">
+  <div class="w c rise"><h2>Go on, <span class="grad">draw something.</span></h2><p class="sub">MeshHop can send it to a channel, in a single radio packet. Try the pen here.</p></div>
+  <div class="easel">
+    <canvas width="640" height="640" role="img" aria-label="Drawing area, 32 by 32 pixels"></canvas>
+    <div class="tools"><fieldset class="seg"><legend class="vh">Tool</legend><label><input type="radio" name="tool" value="pen" checked><span>Pen</span></label><label><input type="radio" name="tool" value="eraser"><span>Eraser</span></label></fieldset><button type="button" id="another">Another picture</button><button type="button" id="clear">Clear</button></div>
+  </div>
+  <p class="c w hint">Or choose a picture below. What you draw stays on this page.</p>
+  <div class="wall">
+    <div class="row"><img src="img/draw/whale.png" width="32" height="32" alt="Whale in a tree" loading="lazy"><img src="img/draw/frog.png" width="32" height="32" alt="Frog" loading="lazy"><img src="img/draw/pizza.png" width="32" height="32" alt="Slice of pizza" loading="lazy"><img src="img/draw/ghosted.png" width="32" height="32" alt="Ghost with a radio" loading="lazy"><img src="img/draw/tRex.png" width="32" height="32" alt="T. rex that can’t reach a radio" loading="lazy"><img src="img/draw/love.png" width="32" height="32" alt="Antennas in love" loading="lazy"><img src="img/draw/robot.png" width="32" height="32" alt="Waving robot" loading="lazy"><img src="img/draw/rain.png" width="32" height="32" alt="Grumpy cloud raining on an antenna" loading="lazy"><img src="img/draw/duck.png" width="32" height="32" alt="Rubber duck" loading="lazy"><img src="img/draw/chicken.png" width="32" height="32" alt="Clucking chicken" loading="lazy"><img src="img/draw/moon.png" width="32" height="32" alt="Sleeping moon" loading="lazy"><img src="img/draw/oneMore.png" width="32" height="32" alt="Roof full of antennas" loading="lazy"><img src="img/draw/owl.png" width="32" height="32" alt="Owl" loading="lazy"><img src="img/draw/submarine.png" width="32" height="32" alt="Submarine" loading="lazy"><img src="img/draw/envy.png" width="32" height="32" alt="Small antenna next to a big one" loading="lazy"><img src="img/draw/battery.png" width="32" height="32" alt="Empty battery" loading="lazy"><img src="img/draw/snail.png" width="32" height="32" alt="Snail" loading="lazy"><img src="img/draw/astronaut.png" width="32" height="32" alt="Astronaut with a radio" loading="lazy"><img src="img/draw/tinCans.png" width="32" height="32" alt="Tin cans on a string" loading="lazy"><img src="img/draw/poo.png" width="32" height="32" alt="Smiling poo" loading="lazy"><img src="img/draw/doughnut.png" width="32" height="32" alt="Bitten doughnut" loading="lazy"><img src="img/draw/distance.png" width="32" height="32" alt="Hearts four hops apart" loading="lazy"></div>
+    <div class="row"><img src="img/draw/sun.png" width="32" height="32" alt="Sun with sunglasses" loading="lazy"><img src="img/draw/penguin.png" width="32" height="32" alt="Freezing penguin" loading="lazy"><img src="img/draw/noAck.png" width="32" height="32" alt="Radios not talking to each other" loading="lazy"><img src="img/draw/ufo.png" width="32" height="32" alt="UFO taking a radio" loading="lazy"><img src="img/draw/cat.png" width="32" height="32" alt="Grumpy cat" loading="lazy"><img src="img/draw/bottle.png" width="32" height="32" alt="Message in a bottle" loading="lazy"><img src="img/draw/flatEarth.png" width="32" height="32" alt="Radio at the edge of the Earth" loading="lazy"><img src="img/draw/sheep.png" width="32" height="32" alt="Sheep" loading="lazy"><img src="img/draw/octopus.png" width="32" height="32" alt="Octopus with four radios" loading="lazy"><img src="img/draw/skeleton.png" width="32" height="32" alt="Skeleton waiting for a reply" loading="lazy"><img src="img/draw/tea.png" width="32" height="32" alt="Cup of tea" loading="lazy"><img src="img/draw/asleep.png" width="32" height="32" alt="Radio asleep in bed" loading="lazy"><img src="img/draw/trophy.png" width="32" height="32" alt="Trophy for ten hops" loading="lazy"><img src="img/draw/fire.png" width="32" height="32" alt="Computer on fire" loading="lazy"><img src="img/draw/bee.png" width="32" height="32" alt="Busy bee" loading="lazy"><img src="img/draw/cactus.png" width="32" height="32" alt="Cactus in the desert" loading="lazy"><img src="img/draw/toaster.png" width="32" height="32" alt="Toaster with burnt toast" loading="lazy"><img src="img/draw/antenna.png" width="32" height="32" alt="Antenna person" loading="lazy"><img src="img/draw/pigeon.png" width="32" height="32" alt="Pigeon with a letter" loading="lazy"><img src="img/draw/ghost.png" width="32" height="32" alt="Ghost" loading="lazy"><img src="img/draw/unplugged.png" width="32" height="32" alt="Plug pulled out of a sad socket" loading="lazy"><img src="img/draw/hugger.png" width="32" height="32" alt="Hugging an antenna on the balcony" loading="lazy"></div>
+  </div>
+  <div class="points w rise"><div><h3>Draw your own</h3><p>There is a pen, an eraser and undo. Save the good ones to send again.</p></div><div><h3>Or pick one</h3><p>44 pictures are ready to go, from a hopping frog to a whale in a tree. Change them first if you like.</p></div><div><h3>Made for radio</h3><p>Drawings are black and white, 32 by 32 pixels. Others need MeshHop to see them.</p></div></div>
+</section>
+<section class="feature soft" id="nodes">
   <div class="w c rise"><h2>Know who is out there.</h2><p class="sub">People, repeaters and rooms your radio has heard.</p></div>
   <fieldset class="seg"><legend class="vh">Show nodes on</legend><label><input type="radio" name="nodes" value="mac" checked><span>Mac</span></label><label><input type="radio" name="nodes" value="pad"><span>iPad</span></label><label><input type="radio" name="nodes" value="phone"><span>iPhone</span></label></fieldset>
   <div class="stage w"><div class="dev mac"><picture><source srcset="img/mac-nodes-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/mac-nodes-light.webp" width="2000" height="1250" alt="Nodes on the Mac: a sortable table with details of Hill repeater beside it." loading="lazy"></picture></div><div class="dev pad"><picture><source srcset="img/pad-nodes-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/pad-nodes-light.webp" width="1240" height="1783" alt="Nodes on the iPad: the list with details of Hill repeater beside it." loading="lazy"></picture></div><div class="dev phone"><picture><source srcset="img/phone-nodes-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/phone-nodes-light.webp" width="780" height="1696" alt="Nodes on the iPhone: people and repeaters with their distance in hops." loading="lazy"></picture></div></div>
   <div class="notes c w"><p class="note on-mac">On the Mac, nodes are a table. Click a column to sort it.</p><p class="note on-pad">On the iPad, select a node and its details open beside the list.</p><p class="note on-phone">On the iPhone, tap a node to see its details.</p></div>
   <div class="points w rise"><div><h3>Find repeaters</h3><p>Ask the repeaters in direct range to answer, and see how well you hear each other.</p></div><div><h3>Trace a route</h3><p>Send a test packet to a repeater and back, and see the signal at every step.</p></div><div><h3>Share a node</h3><p>Pass on a contact with a link, a QR code or a file, or send it to radios nearby.</p></div></div>
 </section>
-<section class="feature soft" id="live">
+<section class="feature" id="live">
   <div class="w c rise"><h2>Watch the mesh at work.</h2><p class="sub">Every packet your radio reports, as it arrives.</p></div>
   <fieldset class="seg"><legend class="vh">Show live on</legend><label><input type="radio" name="live" value="mac" checked><span>Mac</span></label><label><input type="radio" name="live" value="pad"><span>iPad</span></label><label><input type="radio" name="live" value="phone"><span>iPhone</span></label></fieldset>
   <div class="stage w"><div class="dev mac"><picture><source srcset="img/mac-live-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/mac-live-light.webp" width="2000" height="1250" alt="Live on the Mac: a list of packets with the route, signal and bytes of the selected one." loading="lazy"></picture></div><div class="dev pad"><picture><source srcset="img/pad-live-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/pad-live-light.webp" width="1240" height="1783" alt="Live on the iPad: the packet list with the selected packet beside it." loading="lazy"></picture></div><div class="dev phone"><picture><source srcset="img/phone-live-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/phone-live-light.webp" width="780" height="1696" alt="Live on the iPhone: the list of packets." loading="lazy"></picture></div></div>
   <div class="notes c w"><p class="note on-mac">On the Mac, the packet’s route and bytes appear beside the list.</p><p class="note on-pad">On the iPad, list and packet share the screen.</p><p class="note on-phone">On the iPhone, tap a packet to open it.</p></div>
   <div class="points w rise"><div><h3>In plain words</h3><p>Each packet is explained: what it is, who sent it, if that is known, and which way it came.</p></div><div><h3>Byte by byte</h3><p>Choose a field to see where it sits in the packet and what it is for.</p></div><div><h3>Filter and export</h3><p>Show only the kinds you care about, pause the list, or save it to a file.</p></div></div>
 </section>
-<section class="feature"><div class="w"><h2 class="c rise">And there is more.</h2><div class="tiles">
-<div class="t half"><h3>Draw it instead.</h3><p>Send a small black and white drawing to a channel. Others need MeshHop to see it.</p><div class="dev phone crop"><picture><source srcset="img/phone-drawing-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/phone-drawing-light.webp" width="780" height="1696" alt="A drawing of a hut and a flag in the hiking channel." loading="lazy"></picture></div></div>
-<div class="t half"><h3>Say how well you hear them.</h3><p>Answer a message with a signal report. MeshHop fills in the figures.</p><p class="asked">anyone on the hill?</p><p class="report">@Ana, ack: SNR 6.5 dB, RSSI -68 dBm, direct</p></div>
+<section class="feature soft"><div class="w"><h2 class="c rise">And there is more.</h2><div class="tiles">
+<div class="t wide"><div><h3>Say how well you hear them.</h3><p>Answer a message with a signal report. MeshHop fills in the figures.</p></div><div class="chat"><p class="asked">anyone on the hill?</p><p class="report">@Ana, ack: SNR 6.5 dB, RSSI -68 dBm, direct</p></div></div>
 <div class="t"><h3>Block, hide, report.</h3><p>Block a sender, cover offensive messages and add words of your own.</p></div>
 <div class="t"><h3>You decide when to send.</h3><p>Choose a preset for your area. MeshHop sends nothing until you allow it.</p></div>
 <div class="t"><h3>No radio yet?</h3><p>Look around with a simulated one. Its people and messages are made up.</p></div>
 </div></div></section>
-<section class="feature soft"><div class="w"><h2 class="c rise">Made for each of them.</h2><div class="each">
+<section class="feature"><div class="w"><h2 class="c rise">Made for each of them.</h2><div class="each">
 <div><h3>Mac</h3><ul><li>Three columns: list, conversation and details</li><li>Tables you can sort by column</li><li>Keyboard shortcuts for search, text size and settings</li><li>A full guide in the Help menu</li></ul></div>
 <div><h3>iPad</h3><ul><li>List and details side by side</li><li>Tabs at the top, or a sidebar if you prefer</li><li>Touch and hold a message for more</li></ul></div>
 <div><h3>iPhone</h3><ul><li>Everything within reach in four tabs</li><li>Notifications while connected to your radio</li><li>Touch and hold a message for more</li></ul></div>
 </div></div></section>
-<section class="privacy c w"><div class="rise"><h2>What you write <span class="grad">stays yours.</span></h2><p class="sub">No account, no servers, no ads, no analytics. The app makes no internet connections of its own.</p><a href="privacy/">Read the privacy policy ›</a></div></section>
-<section class="feature soft"><div class="w"><h2>What you need</h2><dl>
+<section class="privacy soft c"><div class="w rise"><h2>What you write <span class="grad">stays yours.</span></h2><p class="sub">No account, no servers, no ads, no analytics. The app makes no internet connections of its own.</p><a href="privacy/">Read the privacy policy ›</a></div></section>
+<section class="feature"><div class="w"><h2>What you need</h2><dl>
 <div><dt>Radio</dt><dd>A MeshCore radio with companion firmware and Bluetooth. Tested with the ThinkNode M1.</dd></div>
 <div><dt>iPhone</dt><dd>iOS 26 or later</dd></div><div><dt>iPad</dt><dd>iPadOS 26 or later</dd></div><div><dt>Mac</dt><dd>macOS 26 or later</dd></div>
 <div><dt>Someone in range</dt><dd>Another MeshCore radio, or a repeater that reaches one. Range depends on antennas, height and what is in between.</dd></div>
@@ -109,7 +121,7 @@
 <script>
 // Start with the visitor's own device, and keep all three switches on the same one.
 {
-  const inputs = [...document.querySelectorAll('.seg input')];
+  const inputs = [...document.querySelectorAll('.feature:has(.stage) .seg input')];
   const show = device => inputs.forEach(i => i.checked = i.value === device);
   inputs.forEach(i => i.addEventListener('change', () => {
     const before = i.closest('.seg').getBoundingClientRect().top;
@@ -118,5 +130,75 @@
   }));
   const touch = matchMedia('(pointer: coarse)').matches;
   show(innerWidth < 760 ? 'phone' : touch ? 'pad' : 'mac');
+}
+// The drawing area: 32 by 32 pixels, as in the app.
+{
+  const canvas = document.querySelector('.easel canvas'), paper = canvas.getContext('2d');
+  const wall = document.querySelector('.wall'), pictures = [...wall.querySelectorAll('img')];
+  const size = 32, cell = canvas.width / size;
+  let pixels = new Uint8Array(size * size), last, shown = 0;
+  const paint = () => {
+    paper.fillStyle = '#fff';
+    paper.fillRect(0, 0, canvas.width, canvas.height);
+    paper.fillStyle = '#e4e4ea';
+    for (let i = 1; i < size; i++) {
+      paper.fillRect(i * cell, 0, 1, canvas.height);
+      paper.fillRect(0, i * cell, canvas.width, 1);
+    }
+    paper.fillStyle = '#000';
+    pixels.forEach((black, i) => black && paper.fillRect(i % size * cell, Math.floor(i / size) * cell, cell, cell));
+  };
+  const load = async picture => {
+    picture.loading = 'eager';
+    await picture.decode();
+    const copy = new OffscreenCanvas(size, size).getContext('2d');
+    copy.drawImage(picture, 0, 0, size, size);
+    const { data } = copy.getImageData(0, 0, size, size);
+    pixels = pixels.map((_, i) => data[i * 4] < 128 ? 1 : 0);
+    shown = pictures.findIndex(p => p.src === picture.src);
+    paint();
+  };
+  const place = e => {
+    const box = canvas.getBoundingClientRect();
+    return [e.clientX - box.left, e.clientY - box.top].map(v => Math.floor(v / box.width * size));
+  };
+  const line = (from, to) => {
+    const black = document.querySelector('[name=tool]:checked').value === 'pen' ? 1 : 0;
+    const steps = Math.max(Math.abs(to[0] - from[0]), Math.abs(to[1] - from[1]), 1);
+    for (let i = 0; i <= steps; i++) {
+      const [x, y] = [0, 1].map(k => Math.round(from[k] + (to[k] - from[k]) * i / steps));
+      if (x >= 0 && x < size && y >= 0 && y < size) pixels[y * size + x] = black;
+    }
+    paint();
+  };
+  canvas.addEventListener('pointerdown', e => {
+    if (e.button) return;
+    canvas.setPointerCapture(e.pointerId);
+    last = place(e);
+    line(last, last);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!last) return;
+    const now = place(e);
+    line(last, now);
+    last = now;
+  });
+  for (const end of ['pointerup', 'pointercancel']) canvas.addEventListener(end, () => last = undefined);
+  document.getElementById('clear').addEventListener('click', () => { pixels.fill(0); paint(); });
+  document.getElementById('another').addEventListener('click', () => load(pictures[(shown + 1) % pictures.length]));
+  wall.addEventListener('click', e => {
+    if (e.target.tagName !== 'IMG') return;
+    load(e.target);
+    canvas.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+  // Rows drift without an end, so each needs its pictures twice.
+  if (matchMedia('(prefers-reduced-motion:no-preference)').matches) {
+    for (const row of wall.children) {
+      row.append(...[...row.children].map(p => { const twin = p.cloneNode(); twin.alt = ''; return twin; }));
+      row.classList.add('drift');
+    }
+  }
+  paint();
+  load(pictures.find(p => p.src.endsWith('/frog.png')));
 }
 </script></body></html>

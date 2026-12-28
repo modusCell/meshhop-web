@@ -402,19 +402,22 @@ nav a:hover {
   color: var(--dim);
   margin-top: 8px;
 }
-.t.half {
-  grid-column: span 3;
-  height: 470px;
+.soft .t {
+  background: light-dark(#fff,#1d1d1f);
+}
+.t.wide {
+  grid-column: span 6;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 48px;
+  align-items: center;
+}
+.chat {
   display: flex;
   flex-direction: column;
-}
-.t .crop {
-  margin: 28px auto 0;
-  --ph: 640px;
-  flex: none;
+  gap: 6px;
 }
 .report {
-  margin: auto 0;
   padding: 14px 18px;
   border-radius: 20px;
   background: light-dark(#2a4fc4,#3e5fd0);
@@ -431,14 +434,92 @@ nav a:hover {
   background: light-dark(#e3e3e8,#31343e);
   border-radius: 20px;
   padding: 12px 18px;
-  margin-top: auto;
 }
 .t .asked {
   color: var(--ink);
-  margin-top: auto;
 }
-.t.half .report {
-  margin: 14px 0 auto;
+.easel {
+  width: min(440px,100% - 44px);
+  margin: clamp(36px,5vw,56px) auto 0;
+}
+.easel canvas {
+  display: block;
+  width: 100%;
+  border-radius: 28px;
+  box-shadow: 0 0 0 1px var(--edge),0 26px 60px #0002;
+  cursor: crosshair;
+  touch-action: none;
+}
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-top: 18px;
+}
+.tools .seg {
+  margin: 0 auto 0 0;
+}
+.tools .seg span {
+  min-width: 64px;
+  padding-inline: 12px;
+}
+.tools button {
+  border: 0;
+  background: none;
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--blue);
+  padding: 10px 8px;
+  cursor: pointer;
+}
+.tools button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+.hint {
+  color: var(--dim);
+  margin-top: 28px;
+}
+.wall {
+  display: grid;
+  gap: 18px;
+  margin-top: 28px;
+  padding-block: 2px;
+  overflow: auto clip;
+}
+.row {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+}
+.row img {
+  width: clamp(104px,13vw,164px);
+  height: auto;
+  padding: 9px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--edge);
+  image-rendering: pixelated;
+  cursor: pointer;
+}
+@keyframes drift {
+  to {
+    transform: translateX(calc(-50% - 9px));
+  }
+}
+.wall:has(.drift) {
+  overflow: clip;
+}
+.drift {
+  animation: drift 120s linear infinite;
+}
+.drift:nth-child(even) {
+  animation-direction: reverse;
+}
+@media (hover:hover) {
+  .wall:hover .drift {
+    animation-play-state: paused;
+  }
 }
 .each {
   display: grid;
@@ -585,8 +666,11 @@ footer nav a:hover {
   .points,.each {
     grid-template-columns: 1fr;
   }
-  .t,.t.half {
+  .t {
     grid-column: span 6;
+  }
+  .t.wide {
+    grid-template-columns: 1fr;
   }
   .way .wide {
     display: none;
