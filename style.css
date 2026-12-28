@@ -973,7 +973,23 @@ nav.toc {
   }
 }
 @media (max-width: 480px) {
-  body > nav a:is([href$="#messages"],[href$="privacy/"]) {
+  body > nav a[href$="#messages"] {
     display: none;
+  }
+  body > nav div {
+    gap: 0;
+    padding-inline: 22px 14px;
+  }
+  body > nav a:not(:first-child) {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 370px) {
+  body > nav div {
+    padding-inline: 14px 9px;
+  }
+  body > nav a:not(:first-child) {
+    padding-inline: 5px;
+    font-size: 13px;
   }
 }
